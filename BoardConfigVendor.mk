@@ -2,6 +2,7 @@
 # Automatically generated file. DO NOT MODIFY
 #
 
+ifeq ($(TARGET_UPDATEPACKAGE),)
 AB_OTA_PARTITIONS += \
     abl \
     bluetooth \
@@ -20,3 +21,4 @@ AB_OTA_PARTITIONS += \
     uefisecapp \
     xbl \
     xbl_config
+endif

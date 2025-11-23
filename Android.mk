@@ -5,6 +5,7 @@
 LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),guamp)
+ifeq ($(TARGET_UPDATEPACKAGE),)
 
 $(call add-radio-file-sha1-checked,radio/abl.img,dbde08a78e0b306ae31b2303e758a5cc9801abb6)
 $(call add-radio-file-sha1-checked,radio/bluetooth.img,e91df81ef88bc9f0924f6b284fc3d7a8f1735748)
@@ -24,4 +25,5 @@ $(call add-radio-file-sha1-checked,radio/uefisecapp.img,1f9cab9295f2a4e301905852
 $(call add-radio-file-sha1-checked,radio/xbl.img,eb08930c59728c17d8144fbc763d2c64368489ae)
 $(call add-radio-file-sha1-checked,radio/xbl_config.img,9e850deef450e8055715d265b00dad4352d9c039)
 
+endif
 endif
